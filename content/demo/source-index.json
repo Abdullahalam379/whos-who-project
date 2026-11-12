@@ -1,0 +1,72 @@
+[
+  {
+    "id": "who-brochure",
+    "title": "Who’s Who Pakistan 2025 Brochure",
+    "publisher": "Who’s Who Pakistan (user-supplied brochure)",
+    "url": null,
+    "notes": "Pages 1–7: official visual identity, mission and publications, biography services and general selection philosophy; historical association statements in brochure are not independently verified."
+  },
+  {
+    "id": "economic-survey",
+    "title": "Pakistan Economic Survey 2025–26",
+    "publisher": "Finance Division, Government of Pakistan",
+    "url": "https://www.finance.gov.pk/survey_2026.html",
+    "notes": "Official cross-sector reference for manufacturing, health, education, IT and climate."
+  },
+  {
+    "id": "university-textile",
+    "title": "Insights from Pakistan’s Textile Industry Exposure Visit to Germany",
+    "publisher": "United Nations University (2025)",
+    "url": "https://unu.edu/resource-nexus/article/insights-pakistans-textile-industry-exposure-visit-germany",
+    "notes": "Supports textile/circular production and resource efficiency as genuine challenges and opportunities."
+  },
+  {
+    "id": "world-health",
+    "title": "Advancing universal health coverage in Pakistan",
+    "publisher": "World Health Organization",
+    "url": "https://www.who.int/about/funding/invest-in-who/investment-round/four-years-forward/pakistan-impact-story",
+    "notes": "Official account of primary-care model pilots and upgrades in Pakistan."
+  },
+  {
+    "id": "digital-bhu",
+    "title": "Pakistan Launches First Digital First BHU in Gokina",
+    "publisher": "Government of Pakistan, Press Information Department (2026)",
+    "url": "https://pid.gov.pk/site/press_detail/31524",
+    "notes": "Provides context for digital primary-care systems and telemedicine."
+  },
+  {
+    "id": "unido-energy",
+    "title": "UNIDO: Energy Efficiency in Industry",
+    "publisher": "Pakistan National Commission for UNESCO / UNIDO program description",
+    "url": "https://pncu.gov.pk/ProjectDetail/ZWYwNjMwZDMtNzY5Mi00YTExLWI1MjgtNDU1MjM2NDFlYmJl",
+    "notes": "Industry energy-efficiency and energy-management programs, not evidence about a fictional researcher."
+  },
+  {
+    "id": "unesco-teachers",
+    "title": "Empowering Pakistan’s Educators for an AI-Driven Future",
+    "publisher": "UNESCO (2026)",
+    "url": "https://www.unesco.org/en/articles/empowering-pakistans-educators-ai-driven-future",
+    "notes": "Teacher professional development and AI training contexts."
+  },
+  {
+    "id": "world-bank-education",
+    "title": "Punjab Education Project to Benefit Over Four Million Children",
+    "publisher": "World Bank (2025)",
+    "url": "https://www.worldbank.org/en/news/press-release/2025/08/25/pakistan-world-bank-announces-new-education-project-to-benefit-over-four-million-children-in-punjab",
+    "notes": "Public system and teacher-development context."
+  },
+  {
+    "id": "british-council-arts",
+    "title": "Cultural and Creative Industries in Pakistan",
+    "publisher": "British Council",
+    "url": "https://www.britishcouncil.pk/cultural-and-creative-industries-pakistan",
+    "notes": "Cultural sector contribution and skills/industry barriers."
+  },
+  {
+    "id": "world-bank-poverty",
+    "title": "Pakistan Poverty and Equity Brief: October 2026",
+    "publisher": "World Bank",
+    "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099255104222573036",
+    "notes": "National social and economic inclusion context, not evidence for any specific person."
+  }
+]

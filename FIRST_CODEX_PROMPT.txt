@@ -1,0 +1,11 @@
+We are starting Phase 1 of the Who's Who Pakistan website in THIS EXISTING Next.js project. I already ran `npx create-next-app@latest` with recommended defaults. Do not scaffold a new application, reset my repo, or reinstall Next.js.
+
+First inspect the actual project structure and read the root files: `AGENTS.md`, `BRAND_REFERENCE.md`, `HOMEPAGE_SPEC.md`, and `WEBSITE_BLUEPRINT.md`. The attached 2025 brochure is under `docs/reference/whoswho-brochure-2025.pdf`.
+
+IMPORTANT CHANGE FROM EARLIER DESIGN: The brand identity must follow the brochure's RED + NAVY BLUE + WHITE, approximately #C1272D, #08296C, #FFFFFF. Do not implement the old gold/ivory palette. The site should look like a prestigious, modern editorial encyclopedia of accomplished people, not a generic AI/SaaS page or trophy website.
+
+DO GATE 1 ONLY, NOW. Write code, not just a plan. Replace the default Next.js starter page with a stunning but restrained responsive homepage, high-quality component structure, proper semantic markup, accessible mobile navigation, draft content stored centrally, brand tokens, typography, and the defined sections from HOMEPAGE_SPEC.md. No fake personalities, portrait photos, statistics, recognitions, endorsements, active services, false search functionality or unapproved institutional claims. Use a designed typographic/graphic hero fallback until I provide authorized imagery. Only links/CTAs that actually work.
+
+Use the actual app/ or src/app/ structure you find. Be pragmatic with dependencies. Ensure mobile/desktop quality. Run lint, `npx tsc --noEmit`, and production build (use the scripts the project actually has); fix errors. Show precisely what changed, how I can run and review the page at localhost, and any issues.
+
+After the homepage is ready, STOP before any other pages or dashboards. Ask me for ONE next item: the official approved logo (SVG preferred, or large transparent PNG), with an exact file path. We will supply favicon, hero image, portraits and other assets separately, one at a time as needed.

@@ -1,0 +1,536 @@
+[
+  {
+    "slug": "amara-qadir",
+    "name": "Amara Qadir",
+    "category": "Business & Enterprise",
+    "categorySlug": "business-enterprise",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "role": "Manufacturing Executive & Responsible Business Leader",
+    "eyebrow": "Industry · Leadership · Responsible Manufacturing",
+    "tagline": "Building responsible manufacturing systems and stronger pathways for emerging talent.",
+    "overview": [
+      "Amara Qadir represents a generation of business leaders interested in the intersection of commercial success, operational discipline and responsible growth. Her illustrated career moves from production planning and process redesign into senior leadership, with an emphasis on building factories that perform better while making better use of energy and materials.",
+      "In this fictional profile, her approach is grounded in practical questions: how can a team reduce avoidable waste, develop future managers and give smaller suppliers a clearer path to quality standards? The examples below demonstrate how Who’s Who Pakistan could document a professional journey without reducing it to job titles or unsupported superlatives."
+    ],
+    "education": [
+      "Studies in business administration and operations management (illustrative; no real institution claimed).",
+      "Continuing professional training in operational excellence, leadership and environmental management."
+    ],
+    "career": [
+      {
+        "period": "2021–Present",
+        "title": "Chief Executive Officer",
+        "organization": "Illustrative manufacturing enterprise",
+        "description": "Sets operations strategy, supplier standards, talent development and long-term resource-efficiency priorities."
+      },
+      {
+        "period": "2016–2021",
+        "title": "Managing Director",
+        "organization": "Illustrative industrial business",
+        "description": "Led cross-functional operations, modernisation planning and professional development."
+      },
+      {
+        "period": "2012–2016",
+        "title": "Director, Strategy & Operations",
+        "organization": "Illustrative industrial business",
+        "description": "Introduced performance reviews and cross-team planning around quality, delivery and productivity."
+      },
+      {
+        "period": "2008–2012",
+        "title": "Operations Associate",
+        "organization": "Illustrative industrial company",
+        "description": "Worked across production, procurement and customer-delivery teams."
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Responsible manufacturing",
+        "description": "Illustrative work on reducing material waste and improving process accountability."
+      },
+      {
+        "title": "People development",
+        "description": "A fictional mentorship pathway for new managers and women entering technical leadership."
+      },
+      {
+        "title": "Supplier collaboration",
+        "description": "An example of connecting small suppliers to quality improvement plans."
+      },
+      {
+        "title": "Long-term planning",
+        "description": "Use of clear goals, operational measurement and cross-team learning."
+      }
+    ],
+    "quote": "Progress is strongest when people, processes and purpose move forward together.",
+    "relatedStories": [
+      "a-better-way-to-make-things",
+      "the-quiet-work-of-efficient-energy"
+    ],
+    "researchSourceIds": [
+      "economic-survey",
+      "university-textile",
+      "unido-energy"
+    ],
+    "portrait": "/images/people/amara-qadir-portrait.webp",
+    "thumbnail": "/images/people/amara-qadir-square.webp",
+    "dataStatus": "fictional_editorial_demo",
+    "isVerified": false,
+    "isApproved": false,
+    "recognitionLabels": [],
+    "displayStatus": "Concept preview",
+    "metaDescription": "Building responsible manufacturing systems and stronger pathways for emerging talent.",
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Lahore, Pakistan"
+      },
+      {
+        "label": "Field",
+        "value": "Business & Enterprise"
+      },
+      {
+        "label": "Focus",
+        "value": "Industry, Leadership, Responsible Manufacturing"
+      }
+    ]
+  },
+  {
+    "slug": "sami-raza",
+    "name": "Sami Raza",
+    "category": "Medicine & Health",
+    "categorySlug": "medicine-health",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "role": "Primary Care Physician & Community Health Advocate",
+    "eyebrow": "Healthcare · Access · Patient Experience",
+    "tagline": "Making healthcare simpler to reach, easier to understand and more connected.",
+    "overview": [
+      "Sami Raza is an illustrated primary-care physician whose professional interests lie in continuity of care, practical prevention and well-organised patient services. His story is not a claim about a real physician: it shows how a Who’s Who profile might explain professional influence through patient education, local outreach and clinic improvement.",
+      "The fictional portfolio follows the development of a care team that pays attention to referral pathways, follow-up and communication. It presents collaborative work as a professional contribution rather than treating an individual clinician as the sole cause of community health outcomes."
+    ],
+    "education": [
+      "Medical qualification and postgraduate training in family medicine (illustrative only).",
+      "Continuing learning in clinical quality improvement, communication and health information systems."
+    ],
+    "career": [
+      {
+        "period": "2020–Present",
+        "title": "Clinical Lead, Primary Care",
+        "organization": "Illustrative community healthcare practice",
+        "description": "Coordinates family-practice services, staff development and patient-education programs."
+      },
+      {
+        "period": "2016–2020",
+        "title": "Family Medicine Physician",
+        "organization": "Illustrative outpatient facility",
+        "description": "Developed practical follow-up routines and clearer communication for chronic disease management."
+      },
+      {
+        "period": "2012–2016",
+        "title": "Medical Officer",
+        "organization": "Illustrative healthcare service",
+        "description": "Built clinical experience across patient assessment, referral and preventive care."
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Accessible primary care",
+        "description": "Illustrative programs to improve appointment navigation and continuity of care."
+      },
+      {
+        "title": "Patient education",
+        "description": "Plain-language materials that explain common conditions and follow-up steps."
+      },
+      {
+        "title": "Team learning",
+        "description": "Case discussions and collaborative clinical quality review."
+      },
+      {
+        "title": "Digital workflow",
+        "description": "Careful adoption of electronic documentation and referrals as an illustrative practice."
+      }
+    ],
+    "quote": "Good primary care starts with the person, not the paperwork.",
+    "relatedStories": [
+      "care-begins-closer-to-home",
+      "when-teachers-have-room-to-learn"
+    ],
+    "researchSourceIds": [
+      "world-health",
+      "digital-bhu"
+    ],
+    "portrait": "/images/people/sami-raza-portrait.webp",
+    "thumbnail": "/images/people/sami-raza-square.webp",
+    "dataStatus": "fictional_editorial_demo",
+    "isVerified": false,
+    "isApproved": false,
+    "recognitionLabels": [],
+    "displayStatus": "Concept preview",
+    "metaDescription": "Making healthcare simpler to reach, easier to understand and more connected.",
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Karachi, Pakistan"
+      },
+      {
+        "label": "Field",
+        "value": "Medicine & Health"
+      },
+      {
+        "label": "Focus",
+        "value": "Healthcare, Access, Patient Experience"
+      }
+    ]
+  },
+  {
+    "slug": "farah-nadeem",
+    "name": "Farah Nadeem",
+    "category": "Science & Technology",
+    "categorySlug": "science-technology",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "role": "Engineering Researcher in Energy & Resource Efficiency",
+    "eyebrow": "Research · Engineering · Sustainability",
+    "tagline": "Turning engineering insight into practical decisions about energy, materials and performance.",
+    "overview": [
+      "Farah Nadeem is a fictional engineering researcher whose profile demonstrates how research can be explained through its practical questions and collaborations. Her illustrative work focuses on energy measurement in industrial settings, processes that reduce avoidable losses and the gap between a laboratory insight and adoption on the factory floor.",
+      "Instead of inventing patents or celebrated awards, the portfolio highlights research method: defining a measurable problem, testing alternatives, documenting limitations and communicating results to multidisciplinary teams. It is a useful model for presenting researchers whose achievements may be technical and less visible outside their field."
+    ],
+    "education": [
+      "Engineering degree with a focus on energy systems (illustrative background).",
+      "Advanced research training in experimental design, data interpretation and industrial measurement."
+    ],
+    "career": [
+      {
+        "period": "2022–Present",
+        "title": "Senior Researcher",
+        "organization": "Illustrative engineering research centre",
+        "description": "Guides applied studies on resource use, measurement and industrial process performance."
+      },
+      {
+        "period": "2017–2022",
+        "title": "Research Engineer",
+        "organization": "Illustrative technology laboratory",
+        "description": "Worked on experimental protocols, field measurements and technical reporting."
+      },
+      {
+        "period": "2013–2017",
+        "title": "Graduate Research Assistant",
+        "organization": "Illustrative university program",
+        "description": "Supported interdisciplinary energy-systems and materials projects."
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Applied measurement",
+        "description": "An illustrative approach to turning energy data into operational recommendations."
+      },
+      {
+        "title": "Research transparency",
+        "description": "Clear reporting of methods, assumptions and limits of technical conclusions."
+      },
+      {
+        "title": "Industry collaboration",
+        "description": "Examples of translating laboratory insight into factory decisions."
+      },
+      {
+        "title": "Junior researcher training",
+        "description": "Mentorship in documentation, experimentation and responsible scientific communication."
+      }
+    ],
+    "quote": "A useful discovery is one that survives careful testing and reaches the people who need it.",
+    "relatedStories": [
+      "the-quiet-work-of-efficient-energy",
+      "a-better-way-to-make-things"
+    ],
+    "researchSourceIds": [
+      "unido-energy",
+      "university-textile"
+    ],
+    "portrait": "/images/people/farah-nadeem-portrait.webp",
+    "thumbnail": "/images/people/farah-nadeem-square.webp",
+    "dataStatus": "fictional_editorial_demo",
+    "isVerified": false,
+    "isApproved": false,
+    "recognitionLabels": [],
+    "displayStatus": "Concept preview",
+    "metaDescription": "Turning engineering insight into practical decisions about energy, materials and performance.",
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Islamabad, Pakistan"
+      },
+      {
+        "label": "Field",
+        "value": "Science & Technology"
+      },
+      {
+        "label": "Focus",
+        "value": "Research, Engineering, Sustainability"
+      }
+    ]
+  },
+  {
+    "slug": "bilal-hussain",
+    "name": "Bilal Hussain",
+    "category": "Education & Research",
+    "categorySlug": "education-research",
+    "city": "Peshawar",
+    "country": "Pakistan",
+    "role": "Educator & Teacher Development Researcher",
+    "eyebrow": "Education · Teaching · Professional Learning",
+    "tagline": "Helping educators turn professional learning into better classroom practice.",
+    "overview": [
+      "Bilal Hussain is an illustrated education professional whose career centres on teaching, mentoring and helping teachers respond to the needs of varied classrooms. His hypothetical work ranges from teaching and academic coordination to teacher workshops and research on practical learning environments.",
+      "The profile demonstrates how a directory might document education impact with care: training sessions are not the same as improved outcomes, and meaningful recognition requires evidence from learners, peers and the institutions involved. His fictional career narrative therefore prioritises documented activities and ongoing reflection."
+    ],
+    "education": [
+      "Undergraduate studies in education and social sciences (illustrative only).",
+      "Further learning in assessment design, teacher mentoring and research methods."
+    ],
+    "career": [
+      {
+        "period": "2021–Present",
+        "title": "Director, Professional Learning",
+        "organization": "Illustrative educator development program",
+        "description": "Coordinates teacher learning activities, peer mentoring and accessible teaching resources."
+      },
+      {
+        "period": "2016–2021",
+        "title": "Education Research Associate",
+        "organization": "Illustrative research program",
+        "description": "Studied classroom routines, training needs and inclusive teaching practices."
+      },
+      {
+        "period": "2010–2016",
+        "title": "Teacher & Academic Coordinator",
+        "organization": "Illustrative school network",
+        "description": "Combined classroom teaching with peer observations and teaching-material design."
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Teacher development",
+        "description": "Illustrative mentoring and collaborative professional-learning programs."
+      },
+      {
+        "title": "Evidence-informed practice",
+        "description": "Careful observation and testing of teaching approaches."
+      },
+      {
+        "title": "Inclusive materials",
+        "description": "Accessible examples, varied classroom tasks and culturally appropriate resources."
+      },
+      {
+        "title": "Learning communities",
+        "description": "Peer-led discussion rather than one-off training events."
+      }
+    ],
+    "quote": "Helping teachers grow is one of the most practical ways to invest in learners.",
+    "relatedStories": [
+      "when-teachers-have-room-to-learn",
+      "a-skills-programme-built-around-people"
+    ],
+    "researchSourceIds": [
+      "unesco-teachers",
+      "world-bank-education"
+    ],
+    "portrait": "/images/people/bilal-hussain-portrait.webp",
+    "thumbnail": "/images/people/bilal-hussain-square.webp",
+    "dataStatus": "fictional_editorial_demo",
+    "isVerified": false,
+    "isApproved": false,
+    "recognitionLabels": [],
+    "displayStatus": "Concept preview",
+    "metaDescription": "Helping educators turn professional learning into better classroom practice.",
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Peshawar, Pakistan"
+      },
+      {
+        "label": "Field",
+        "value": "Education & Research"
+      },
+      {
+        "label": "Focus",
+        "value": "Education, Teaching, Professional Learning"
+      }
+    ]
+  },
+  {
+    "slug": "zoya-kamal",
+    "name": "Zoya Kamal",
+    "category": "Arts & Culture",
+    "categorySlug": "arts-culture",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "role": "Visual Artist & Cultural Storytelling Practitioner",
+    "eyebrow": "Arts · Heritage · Creative Practice",
+    "tagline": "Preserving local narratives while making contemporary creative work accessible to new audiences.",
+    "overview": [
+      "Zoya Kamal is a fictional visual artist and cultural practitioner whose work combines design, storytelling and community participation. Her illustrated career shows how a professional profile can capture the value of the creative process: field conversations, collaboration with craftspeople and the presentation of local cultural perspectives.",
+      "In the example, her projects move between independent artistic practice and public workshops. The intention is not to assert real exhibitions, grants or awards; it is to demonstrate that creative contribution can be evaluated through completed work, documented reach, peer review and authentic community collaboration."
+    ],
+    "education": [
+      "Education in visual communication and studio practice (illustrative only).",
+      "Professional development in curatorial methods and participatory arts practice."
+    ],
+    "career": [
+      {
+        "period": "2020–Present",
+        "title": "Independent Creative Director",
+        "organization": "Illustrative arts practice",
+        "description": "Develops community-centred visual storytelling and multi-format arts projects."
+      },
+      {
+        "period": "2015–2020",
+        "title": "Visual Designer & Workshop Facilitator",
+        "organization": "Illustrative creative studio",
+        "description": "Collaborated on cultural storytelling projects and public learning experiences."
+      },
+      {
+        "period": "2011–2015",
+        "title": "Emerging Studio Artist",
+        "organization": "Independent practice (fictional)",
+        "description": "Built a portfolio of design experiments and place-based narratives."
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Cultural documentation",
+        "description": "Illustrative work collecting stories with consent and cultural sensitivity."
+      },
+      {
+        "title": "Creative education",
+        "description": "Workshops giving younger creatives opportunities to experiment and collaborate."
+      },
+      {
+        "title": "Community partnerships",
+        "description": "Projects shaped jointly with local storytellers and craftspeople."
+      },
+      {
+        "title": "Access to the arts",
+        "description": "Exhibitions and formats designed for wider audiences as a fictional scenario."
+      }
+    ],
+    "quote": "Culture stays alive when people can see themselves in the stories being told.",
+    "relatedStories": [
+      "making-space-for-local-stories",
+      "when-teachers-have-room-to-learn"
+    ],
+    "researchSourceIds": [
+      "british-council-arts"
+    ],
+    "portrait": "/images/people/zoya-kamal-portrait.webp",
+    "thumbnail": "/images/people/zoya-kamal-square.webp",
+    "dataStatus": "fictional_editorial_demo",
+    "isVerified": false,
+    "isApproved": false,
+    "recognitionLabels": [],
+    "displayStatus": "Concept preview",
+    "metaDescription": "Preserving local narratives while making contemporary creative work accessible to new audiences.",
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Quetta, Pakistan"
+      },
+      {
+        "label": "Field",
+        "value": "Arts & Culture"
+      },
+      {
+        "label": "Focus",
+        "value": "Arts, Heritage, Creative Practice"
+      }
+    ]
+  },
+  {
+    "slug": "daniyal-shah",
+    "name": "Daniyal Shah",
+    "category": "Public & Social Service",
+    "categorySlug": "public-social-service",
+    "city": "Multan",
+    "country": "Pakistan",
+    "role": "Community Programmes & Skills Development Leader",
+    "eyebrow": "Community · Opportunity · Social Inclusion",
+    "tagline": "Connecting local talent with practical learning and pathways into work.",
+    "overview": [
+      "Daniyal Shah is a fictional community-programmes leader whose professional story focuses on listening, coordinating and improving access to useful opportunities. The example draws on realistic themes in community development: training must relate to actual needs, information must be understandable, and programmes should be evaluated by more than attendance alone.",
+      "His illustrated work involves partnerships among educators, volunteers and small businesses. In a real Who’s Who application, claims about who benefited, how outcomes changed and what resources were used would all require supporting evidence. Here the narrative exists solely to demonstrate that kind of structured presentation."
+    ],
+    "education": [
+      "Studies in social development and programme management (illustrative only).",
+      "Additional training in safeguarding, community engagement and programme evaluation."
+    ],
+    "career": [
+      {
+        "period": "2021–Present",
+        "title": "Programme Director",
+        "organization": "Illustrative community development initiative",
+        "description": "Coordinates training partnerships and programme reviews with local stakeholders."
+      },
+      {
+        "period": "2016–2021",
+        "title": "Community Programmes Manager",
+        "organization": "Illustrative nonprofit project",
+        "description": "Supported access to vocational information, mentorship and referral networks."
+      },
+      {
+        "period": "2012–2016",
+        "title": "Field Coordinator",
+        "organization": "Illustrative civic service program",
+        "description": "Built experience in community engagement and basic project reporting."
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Skills access",
+        "description": "Illustrative short programmes adapted to participants’ circumstances."
+      },
+      {
+        "title": "Local partnerships",
+        "description": "Relationships between employers, educators and community organisations."
+      },
+      {
+        "title": "Participant feedback",
+        "description": "Practical ways to use feedback to redesign support."
+      },
+      {
+        "title": "Responsible reporting",
+        "description": "An emphasis on safeguarding, consent and reporting limitations."
+      }
+    ],
+    "quote": "A useful programme starts by listening to the people it intends to serve.",
+    "relatedStories": [
+      "a-skills-programme-built-around-people",
+      "care-begins-closer-to-home"
+    ],
+    "researchSourceIds": [
+      "world-bank-poverty",
+      "world-bank-education"
+    ],
+    "portrait": "/images/people/daniyal-shah-portrait.webp",
+    "thumbnail": "/images/people/daniyal-shah-square.webp",
+    "dataStatus": "fictional_editorial_demo",
+    "isVerified": false,
+    "isApproved": false,
+    "recognitionLabels": [],
+    "displayStatus": "Concept preview",
+    "metaDescription": "Connecting local talent with practical learning and pathways into work.",
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Multan, Pakistan"
+      },
+      {
+        "label": "Field",
+        "value": "Public & Social Service"
+      },
+      {
+        "label": "Focus",
+        "value": "Community, Opportunity, Social Inclusion"
+      }
+    ]
+  }
+]

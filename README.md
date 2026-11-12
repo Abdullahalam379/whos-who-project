@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Who's Who Pakistan
 
-## Getting Started
+A responsive public editorial website prototype built in the existing Next.js App Router project.
 
-First, run the development server:
+## Run locally
 
-```bash
+```powershell
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Demo Mode
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Demo Mode uses fictional profile and story examples stored only in `lib/data/mock-content.ts`. Sample profiles and stories are visibly labeled, and metadata is set to `noindex, nofollow, noarchive` when the mode is enabled. These examples are not real people, claims, recognitions, interviews, or publication decisions.
 
-## Learn More
+For a local preview, copy `.env.example` to `.env.local` (or create `.env.local` with `DEMO_MODE=true`) **before starting or building**:
 
-To learn more about Next.js, take a look at the following resources:
+```powershell
+Copy-Item .env.example .env.local
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To use production content mode, set `DEMO_MODE=false` or remove the variable from `.env.local`, then restart/rebuild. The production content adapter currently has no published records, so people and stories show their designed empty states. Demo mode is a build-time setting for statically prerendered pages: create separate preview and production builds with the appropriate environment value.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```powershell
+$env:DEMO_MODE='true'; npm run build
+$env:DEMO_MODE='false'; npm run build
+```
 
-## Deploy on Vercel
+The application does not accept applications, nominations, contact submissions, or user accounts. It does not connect to a CMS or database.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Public routes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`/`, `/people`, `/people/[slug]`, `/professions`, `/recognition`, `/stories`, `/stories/[slug]`, `/about`, `/how-it-works`, `/eligibility`, `/apply`, and `/contact`.
+
+## Verification
+
+```powershell
+npm run lint
+npx tsc --noEmit
+npm run build
+```

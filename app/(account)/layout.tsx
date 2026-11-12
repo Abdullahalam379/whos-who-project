@@ -1,0 +1,3 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+export default function AccountLayout({ children }: { children: ReactNode }) { return <div className="account-shell"><div className="preview-strip">Member &amp; Admin Portal</div><header className="account-header"><Link className="wordmark" href="/"><span>WHO’S WHO</span><small>PAKISTAN</small></Link><Link className="account-back" href="/">Back to public website <span aria-hidden="true">↗</span></Link></header><main className="account-main">{children}</main><footer className="account-footer">WHO’S WHO PAKISTAN <span>Member portal · Secure account access</span></footer></div>; }

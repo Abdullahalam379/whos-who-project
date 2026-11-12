@@ -1,69 +1,23 @@
 import Image from "next/image";
+import Link from "next/link";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { PersonCard, StoryCard } from "@/components/content-cards";
+import { getPublicPeople, getPublishedStories, professions, demoMode } from "@/lib/data/public-content";
 
-export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
-}
+export default async function Home() {
+  const people = await getPublicPeople();
+  const stories = await getPublishedStories();
+
+  return <div className="site-shell"><a className="skip-link" href="#main">Skip to content</a><SiteHeader/><main id="main">
+<section className="hero" aria-labelledby="home-hero-title"><div className="hero-inner"><div className="hero-copy"><p className="hero-eyebrow">WHO’S WHO PAKISTAN&nbsp; · &nbsp;A PROFESSIONAL ENCYCLOPEDIA</p><h1 id="home-hero-title"><span>Documenting</span><span>achievement.</span><span className="hero-red">Recognizing</span><span className="hero-red">contribution.</span></h1><p className="hero-lede">A considered record of professional journeys, accomplishments and contributions across the many fields shaping Pakistan.</p><div className="hero-actions"><Link className="button" href="/people">Explore People <span aria-hidden="true">→</span></Link><Link className="hero-secondary" href="/how-it-works">How consideration works <span aria-hidden="true">→</span></Link></div><ul className="hero-highlights" aria-label="Publication themes"><li><span aria-hidden="true">▱</span>Professional<br/>Journeys</li><li><span aria-hidden="true">◇</span>Notable<br/>Contributions</li><li><span aria-hidden="true">▤</span>A Public<br/>Record</li></ul></div><div className="hero-art"><Image src="/images/hero/whoswho-encyclopedia.webp" alt="Concept illustration of a Who’s Who Pakistan encyclopedia beside Minar-e-Pakistan" width={878} height={802} priority sizes="(max-width: 760px) 100vw, 54vw"/></div></div></section>
+<section className="search-band"><div className="container search-row"><div><p className="eyebrow" style={{color:"#ff9b9f",marginBottom:8}}>DISCOVER THE DIRECTORY</p><h2>Find a professional story</h2><p>Search published profiles by name, field or contribution.</p></div><form className="search-form" action="/people"><input name="q" aria-label="Search people" placeholder="Name, profession or field"/><button>Search people →</button></form><Link className="hero-secondary" style={{color:"white"}} href="/people">View directory ↗</Link></div></section>
+<section className="home-section"><div className="container"><div className="section-head"><div><p className="eyebrow">SELECTED JOURNEYS</p><h2>People shaping their fields</h2></div><p>Professional stories are presented with care and context. Sample profiles are illustrative only.</p></div>{people.length?<><div className="feature-grid">{people.slice(0,6).map(p=><PersonCard key={p.slug} person={p}/>)}</div>{demoMode&&<p className="sample-notice">Sample profiles are fictional demonstrations. No person, achievement or recognition shown is real or verified.</p>}</>:<div className="empty-state"><span className="empty-rule"/><h2>Profiles will appear here as approved records are published.</h2><p>The directory is ready to present published biographies and professional contributions.</p></div>}<div className="link-row"><Link href="/people">Explore the directory →</Link></div></div></section>
+<section className="home-section" style={{background:"var(--paper)"}}><div className="container"><div className="section-head"><div><p className="eyebrow">FIELDS OF CONTRIBUTION</p><h2>Many disciplines. Shared purpose.</h2></div><p>Explore professional fields across enterprise, health, research, culture and public life.</p></div><div className="profession-grid">{professions.map((p,i)=><Link className="profession-card" href={`/people?sector=${encodeURIComponent(p.name)}`} key={p.slug}><span>0{i+1} / FIELD</span><h3>{p.name}</h3><p>{p.description}</p></Link>)}</div><div className="link-row"><Link href="/professions">All professional fields →</Link></div></div></section>
+<section className="publication-section" aria-labelledby="publication-title"><div className="container publication-feature"><figure className="publication-art"><Image src="/images/publication/whoswho-publication-concept.webp" alt="Concept illustration of a Who’s Who Pakistan hardcover publication" fill sizes="(max-width: 767px) 100vw, (max-width: 1100px) 48vw, 610px"/><figcaption>Publication concept illustration</figcaption></figure><div className="publication-copy"><p className="eyebrow">ABOUT THE PUBLICATION</p><h2 id="publication-title">Every remarkable career <em>deserves to be remembered.</em></h2><p className="publication-lede">Who’s Who Pakistan brings together professional journeys, meaningful achievements and contributions across the fields shaping our country.</p><ul className="publication-features"><li><span className="publication-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3.5 5.5c3.5-1.3 6.3-.8 8.5 1.4v13c-2.2-2.2-5-2.7-8.5-1.4v-13Zm17 0c-3.5-1.3-6.3-.8-8.5 1.4v13c2.2-2.2 5-2.7 8.5-1.4v-13Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/></svg></span><span>Document professional journeys</span></li><li><span className="publication-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2 14 5l2.7-.1.9 2.5 2.3 1.4-.7 2.6.7 2.6-2.3 1.4-.9 2.5-2.7-.1-2 1.8-2-1.8-2.7.1-.9-2.5-2.3-1.4.7-2.6-.7-2.6 2.3-1.4.9-2.5L10 5l2-1.8Z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round"/><circle cx="12" cy="11.5" r="3" stroke="currentColor" strokeWidth="1.6"/><path d="m8.5 17-1 4 4.5-2 4.5 2-1-4" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round"/></svg></span><span>Recognize meaningful contributions</span></li><li><span className="publication-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m12 3 9 4.7-9 4.8-9-4.8L12 3Zm-9 9 9 4.8 9-4.8M3 16.5l9 4.5 9-4.5" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round"/></svg></span><span>Preserve stories for future generations</span></li></ul><Link className="publication-cta" href="/about">About Who’s Who Pakistan <span aria-hidden="true">→</span></Link></div></div></section>
+<section className="home-section" style={{background:"var(--paper)"}}><div className="container"><div className="section-head"><div><p className="eyebrow">A PROPOSED APPROACH</p><h2>A considered path to publication</h2></div><p>This process is presented as a working proposal, not a statement of currently operating services or finalized policy.</p></div><div className="steps-row">{["Submit or be nominated","Share professional information","Review and consideration","Approved profiles may be published"].map((x,i)=><div className="step" key={x}><span>0{i+1}</span><h3>{x}</h3></div>)}</div><div className="link-row"><Link href="/how-it-works">Explore the proposed process →</Link></div></div></section>
+<section className="recognition-band"><div className="container recognition-inner"><div><p className="eyebrow" style={{color:"#ff9b9f"}}>RECOGNITION</p><h2>Inclusion and distinction are not the same thing.</h2></div><div><p>A published biography documents a professional journey. Any additional recognition would be a separate consideration with its own publicly explained basis. No recognition labels are currently represented as active.</p><Link href="/recognition">Understand the distinction →</Link></div></div></section>
+<section className="home-section"><div className="container"><div className="section-head"><div><p className="eyebrow">STORIES & INTERVIEWS</p><h2>Ideas behind the work</h2></div><p>Editorial features can bring professional practice, perspective and context into focus.</p></div>{stories.length?<div className="story-grid">{stories.slice(0,3).map(s=><StoryCard key={s.slug} story={s}/>)}</div>:<div className="empty-state"><span className="empty-rule"/><h2>Editorial stories are being prepared.</h2><p>Published interviews and features will be collected here.</p></div>}<div className="link-row"><Link href="/stories">Visit stories & interviews →</Link></div></div></section>
+<section className="cta-band"><div className="container cta-inner"><div><p className="eyebrow">THE NEXT CHAPTER</p><h2>A professional journey worth documenting?</h2><p>Learn about the proposed route to consideration.</p></div><Link className="button" href="/apply">How to Be Considered <span>↗</span></Link></div></section></main><SiteFooter/></div>}
+
+
