@@ -1,0 +1,6 @@
+import { getCurrentUser } from "@/lib/auth/session";
+import { getMemberWorkspace } from "@/lib/workspace/data";
+import { PortfolioBuilder,SupportingFiles } from "@/components/workspace/forms";
+export const metadata={title:"Professional Portfolio | Who’s Who Pakistan",robots:{index:false,follow:false}};
+export const instant = false;
+export default async function PortfolioPage(){const user=await getCurrentUser();if(!user)return null;const workspace=await getMemberWorkspace(user.id);const status=workspace.application?.status||"draft";const locked=status!=="draft";return <><header className="workspace-page-heading"><p className="eyebrow">YOUR EXPERIENCE & CONTRIBUTIONS</p><h1>Professional portfolio</h1><p>{locked?"Review the details preserved with your submitted application.":"Organize career history, education, achievements and contributions. Save a draft whenever you need to pause."}</p></header><PortfolioBuilder initial={workspace.items as {id:string;kind:"career"|"education"|"achievement"|"contribution";title:string;organization:string|null;period:string|null;description:string}[]} locked={locked}/><SupportingFiles files={workspace.files as {id:string;name:string;mimeType:string;byteSize:number;createdAt:number}[]} canUpload={!locked||status==="needs_information"}/></>}

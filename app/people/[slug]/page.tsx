@@ -28,7 +28,7 @@ async function Profile({ params }: PageProps) {
   const person = await getPerson(slug);
   if (!person) notFound();
 
-  const stories = (await getPublishedStories()).filter((story) => person.relatedStories.includes(story.slug));
+  const stories = (await getPublishedStories()).filter((story) => story.relatedPersonSlug === person.slug || person.relatedStories.includes(story.slug));
   const focus = person.facts.find((fact) => fact.label.toLocaleLowerCase() === "focus")?.value.split(",").map((item) => item.trim()) ?? [];
 
   return (

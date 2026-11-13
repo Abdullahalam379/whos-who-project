@@ -1,13 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Suspense } from "react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { PersonCard, StoryCard } from "@/components/content-cards";
-import { getPublicPeople, getPublishedStories, professions, demoMode } from "@/lib/data/public-content";
+import { getPublicPeople, getPublishedStories, getProfessionCategories, demoMode } from "@/lib/data/public-content";
 
-export default async function Home() {
+export default function Home() { return <Suspense fallback={<div className="site-shell"><SiteHeader/><main><section className="hero"><div className="hero-inner"><div className="hero-copy"><p className="hero-eyebrow">WHO’S WHO PAKISTAN · A PROFESSIONAL ENCYCLOPEDIA</p><h1>Documenting achievement. <span className="hero-red">Recognizing contribution.</span></h1><p className="hero-lede">A considered record of professional journeys, accomplishments and contributions across the many fields shaping Pakistan.</p><Link className="button" href="/people">Explore people →</Link></div><div className="hero-art"><Image src="/images/hero/whoswho-encyclopedia.webp" alt="Who's Who Pakistan encyclopedia concept artwork" width={878} height={802} priority sizes="(max-width: 760px) 100vw, 54vw"/></div></div></section></main><SiteFooter/></div>}><HomeContent/></Suspense>; }
+
+async function HomeContent() {
   const people = await getPublicPeople();
   const stories = await getPublishedStories();
+  const professions = await getProfessionCategories();
 
   return <div className="site-shell"><a className="skip-link" href="#main">Skip to content</a><SiteHeader/><main id="main">
 <section className="hero" aria-labelledby="home-hero-title"><div className="hero-inner"><div className="hero-copy"><p className="hero-eyebrow">WHO’S WHO PAKISTAN&nbsp; · &nbsp;A PROFESSIONAL ENCYCLOPEDIA</p><h1 id="home-hero-title"><span>Documenting</span><span>achievement.</span><span className="hero-red">Recognizing</span><span className="hero-red">contribution.</span></h1><p className="hero-lede">A considered record of professional journeys, accomplishments and contributions across the many fields shaping Pakistan.</p><div className="hero-actions"><Link className="button" href="/people">Explore People <span aria-hidden="true">→</span></Link><Link className="hero-secondary" href="/how-it-works">How consideration works <span aria-hidden="true">→</span></Link></div><ul className="hero-highlights" aria-label="Publication themes"><li><span aria-hidden="true">▱</span>Professional<br/>Journeys</li><li><span aria-hidden="true">◇</span>Notable<br/>Contributions</li><li><span aria-hidden="true">▤</span>A Public<br/>Record</li></ul></div><div className="hero-art"><Image src="/images/hero/whoswho-encyclopedia.webp" alt="Concept illustration of a Who’s Who Pakistan encyclopedia beside Minar-e-Pakistan" width={878} height={802} priority sizes="(max-width: 760px) 100vw, 54vw"/></div></div></section>

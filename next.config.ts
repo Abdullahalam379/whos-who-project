@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  distDir: process.env.WORKSPACE_QA_TEST === "true" ? ".next-workspace-qa" : ".next",
   experimental: {
     agentFeedback: true,
   },

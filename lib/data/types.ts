@@ -40,8 +40,8 @@ export type Person = {
   portrait: string;
   thumbnail: string;
   dataStatus: string;
-  isVerified: false;
-  isApproved: false;
+  isVerified: boolean;
+  isApproved: boolean;
   recognitionLabels: string[];
   displayStatus: string;
   metaDescription: string;
@@ -61,7 +61,8 @@ export type Story = {
   image: string;
   author: string;
   relatedPersonSlug: string;
+  coverFileId?: string;
   dataStatus: string;
-  isApproved: false;
+  isApproved: boolean;
   displayStatus: string;
 };

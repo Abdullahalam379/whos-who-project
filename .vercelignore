@@ -1,0 +1,11 @@
+.vercel
+.env*
+node_modules
+.next
+.next-workspace-qa
+local.db*
+workspace-redesign-qa.db*
+*.tsbuildinfo
+review/
+design-reference/
+scripts/

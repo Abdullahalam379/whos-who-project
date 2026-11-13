@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.next-workspace-qa/
 /out/
 
 # production
@@ -45,3 +46,10 @@ next-env.d.ts
 .env*
 local.db
 local.db-*
+.workspace-flow-qa-*.db*
+*.db
+*.db-*
+/review/
+/design-reference/
+__pycache__/
+*.pyc
