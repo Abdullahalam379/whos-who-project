@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./home-hero.css";
 import { siteCopy } from "@/content/site-copy";
 import { demoMode } from "@/lib/data/public-content";
 
