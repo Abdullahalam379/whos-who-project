@@ -1,0 +1,96 @@
+{
+  "slug": "khalil-a-sattar",
+  "name": "Khalil A. Sattar",
+  "profession": "Business & Enterprise",
+  "professionSlug": "business-enterprise",
+  "city": "Karachi",
+  "country": "Pakistan",
+  "location": "Karachi, Pakistan · professional connection",
+  "role": "Founder and Chief Executive of K&N’s; poultry-industry entrepreneur and leader",
+  "eyebrow": "Business & Enterprise · Professional profile",
+  "tagline": "The Visionary Behind Pakistan’s Poultry Revolution",
+  "overview": [
+    "Khalil A. Sattar is the founder and Chief Executive of K&N’s, an enterprise that traces its beginnings to a 1,000-chick poultry farm established in 1964. Over the decades, the business expanded across breeding, feed production, farming, processing and branded food products, helping demonstrate what integrated poultry production could achieve in Pakistan. [S01, S02]",
+    "A 2015 report describes an earlier 1963 trial; K&N’s identifies 1964 as its formal founding year. The distinction is retained here: the earlier account describes experimentation before the company’s recorded launch. Sattar also held leadership roles in the Pakistan Poultry Association and became founder Chairman of K&N’s Foundation. [S02, S06, S08]",
+    "Harvard Business School published a teaching case about K&N’s business strategy in 2011. Sattar was named among recipients of the 2016 Who’s Who Pakistan Professionals Award in contemporary reporting. These are distinct records: the Harvard case concerns the enterprise, while the award is a historical recognition subject to archival review. [S05, S10]"
+  ],
+  "education": [
+    "A 2018 Pakistan Business Council professional biography records studies in International Relations and Law at Karachi University; a specific degree or graduation year is not established. [S07]"
+  ],
+  "career": [
+    {
+      "period": "1963 · early experiment",
+      "title": "Early poultry-farming trial",
+      "organization": "Family business premises · Karachi",
+      "description": "A 2015 Dawn report describes an early trial in unused space at the family’s cooking-oil business. K&N’s records January 1964 as its formal beginning. [S01, S02]"
+    },
+    {
+      "period": "1964",
+      "title": "Established the K&N’s poultry venture",
+      "organization": "K&N’s",
+      "description": "The company traces its origin to a farm raising 1,000 broiler chicks. [S01]"
+    },
+    {
+      "period": "1971 onward",
+      "title": "Expanded integrated production capabilities",
+      "organization": "K&N’s",
+      "description": "Reporting describes the development of feed operations, breeding, hatcheries, farming and later processing capabilities. [S02, S14]"
+    },
+    {
+      "period": "From 1979",
+      "title": "Pakistan Poultry Association leadership",
+      "organization": "Pakistan Poultry Association",
+      "description": "The association’s historical list records a chairmanship for 1979–1981 and later terms. This is professional service, not an award. [S06]"
+    },
+    {
+      "period": "2014",
+      "title": "Founder Chairman",
+      "organization": "K&N’s Foundation",
+      "description": "The foundation records its incorporation in September 2014 and identifies Sattar as its founder Chairman. [S08]"
+    },
+    {
+      "period": "May 2025",
+      "title": "Industry discussion on value addition and exports",
+      "organization": "K&N’s",
+      "description": "A government press release identified Sattar as K&N’s CEO during a discussion of branding, documentation, value addition and meat-export constraints. [S15]"
+    }
+  ],
+  "contributions": [
+    {
+      "title": "Poultry value-chain development",
+      "description": "K&N’s developed activities across breeding, feed, farming, processing and branded products; the enterprise’s strategy is documented in company history and sector reporting. [S01, S02, S14]"
+    },
+    {
+      "title": "Industry leadership and knowledge-sharing",
+      "description": "Historical association records and sector research describe professional leadership and technical advisory activity connected with poultry development. [S06, S07, S14]"
+    },
+    {
+      "title": "Institutional community programmes",
+      "description": "K&N’s Foundation publishes programmes in healthcare, education, nutrition and relief. These are described as the foundation’s work, not attributed as individual donations. [S08, S09]"
+    }
+  ],
+  "quote": "",
+  "relatedStories": ["the-visionary-behind-pakistans-poultry-revolution"],
+  "researchSourceIds": ["s01", "s02", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s14", "s15"],
+  "portrait": "/images/people/archive/khalil-a-sattar.webp",
+  "thumbnail": "/images/people/archive/khalil-a-sattar.webp",
+  "archiveImage": "/images/people/archive/khalil-sattar-award-presentation.png",
+  "dataStatus": "researched_editorial_draft",
+  "isVerified": false,
+  "isApproved": false,
+  "recognitionLabels": [],
+  "displayStatus": "Editorial preview · draft",
+  "metaDescription": "A source-backed editorial draft on K&N’s founder Khalil A. Sattar, the company’s 1964 beginnings, poultry-industry development, and a historical 2016 Who’s Who Pakistan award record.",
+  "archivalRecognition": {
+    "title": "Who’s Who Pakistan Professionals Award",
+    "year": "2016",
+    "context": "",
+    "attribution": ""
+  },
+  "facts": [
+    {"label": "Professional connection", "value": "Karachi, Pakistan"},
+    {"label": "Organization", "value": "K&N’s"},
+    {"label": "Specialist field", "value": "Poultry & Food Industry"},
+    {"label": "Company origin", "value": "January 1964, according to K&N’s history"}
+  ]
+}

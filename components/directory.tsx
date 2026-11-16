@@ -57,7 +57,7 @@ export function Directory({ people, categories }: { people: Person[]; categories
           {(query || category) && <button className="button" type="button" onClick={() => { setQuery(""); setCategory(""); }}>Clear filters</button>}
         </section>
       )}
-      {people.length > 0 && <p className="directory-preview-note">Concept preview: the people and biographies shown are fictional demonstrations. None are approved, verified, or recognized Who’s Who members.</p>}
+      {people.length > 0 && <p className="directory-preview-note">Concept preview: fictional personas are demonstrations only. Khalil A. Sattar is a source-backed editorial draft and is not yet approved for publication. No fictional identity or historical record shown here represents a current Who’s Who recognition decision.</p>}
     </>
   );
 }

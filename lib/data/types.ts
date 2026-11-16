@@ -46,6 +46,8 @@ export type Person = {
   displayStatus: string;
   metaDescription: string;
   facts: { label: string; value: string }[];
+  archivalRecognition?: { title: string; year: string; context: string; attribution: string };
+  archiveImage?: string;
 };
 
 export type Story = {
@@ -65,4 +67,5 @@ export type Story = {
   dataStatus: string;
   isApproved: boolean;
   displayStatus: string;
+  sections?: { heading: string; paragraphs: string[] }[];
 };

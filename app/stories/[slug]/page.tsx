@@ -8,6 +8,10 @@ import { demoMode, getContextSources, getPerson, getPublishedStories, getStory }
 
 type PageProps = { params: Promise<{ slug: string }> };
 
+function displayEditorialText(text: string) {
+  return text.replace(/\s*\[S\d+(?:,\s*S\d+)*\]/g, "");
+}
+
 export async function generateMetadata({ params }: PageProps) {
   const { slug } = await params;
   const story = await getStory(slug);
@@ -36,27 +40,38 @@ async function Article({ params }: PageProps) {
   const relatedStories = person
     ? allStories.filter((item) => item.slug !== story.slug && person.relatedStories.includes(item.slug)).slice(0, 2)
     : allStories.filter((item) => item.slug !== story.slug).slice(0, 2);
+  const isResearchDraft = story.dataStatus === "researched_editorial_draft";
 
   return (
-    <PublicPage kicker={story.category} title={story.title} intro={story.standfirst}>
+    <PublicPage kicker={story.category} title={story.title} intro={story.standfirst} contentClassName={isResearchDraft ? "sattar-story-content" : undefined} editorialHero={isResearchDraft ? <section className="sattar-story-masthead" aria-labelledby="sattar-story-title">
+      <div className="sattar-story-copy">
+        <p className="eyebrow">BUSINESS &amp; ENTERPRISE</p>
+        <h1 id="sattar-story-title">The Visionary Behind <em>Pakistan’s Poultry Revolution</em></h1>
+        <p>{story.standfirst}</p>
+        <div className="sattar-story-byline">WHO’S WHO PAKISTAN</div>
+      </div>
+      <figure className="sattar-story-image">
+        <div className="sattar-story-art"><Image src={story.image} alt="Editorial cover artwork for the Khalil A. Sattar feature" fill priority sizes="(max-width: 900px) 100vw, 50vw"/></div>
+      </figure>
+    </section> : undefined}>
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><span aria-hidden="true"> / </span><Link href="/stories">Stories</Link><span aria-hidden="true"> / </span><span aria-current="page">{story.title}</span>
       </nav>
-      <div className="article-meta"><span>{story.category}</span><span aria-hidden="true">·</span><span>{story.readingMinutes} min read</span><span className="article-demo-label">{story.dataStatus === "fictional_editorial_demo" ? "Concept preview · fictional editorial example" : "Editorial feature"}</span></div>
-      <figure className="article-cover">
+      {!isResearchDraft && <div className="article-meta"><span>{story.category}</span><span aria-hidden="true">·</span><span>{story.readingMinutes} min read</span><span className="article-demo-label">{story.dataStatus === "fictional_editorial_demo" ? "Concept preview · fictional editorial example" : "Editorial feature"}</span></div>}
+      {!isResearchDraft && <figure className="article-cover">
         <Image src={story.image} alt={`${story.dataStatus === "fictional_editorial_demo" ? "Concept cover illustration" : "Cover image"} for “${story.title}”`} fill priority sizes="(max-width: 760px) 100vw, 1280px" />
         {story.dataStatus === "fictional_editorial_demo" && <figcaption>Original concept artwork for this illustrative article</figcaption>}
-      </figure>
-      <article className="article-body">
-        <p className="article-dek">{story.standfirst}</p>
-        {story.body.map((paragraph, index) => <p key={`${story.slug}-paragraph-${index}`}>{paragraph}</p>)}
-        <p className="article-byline">{story.author}{story.dataStatus === "fictional_editorial_demo" && <><span>·</span> Concept preview; not a real interview or verified account.</>}</p>
+      </figure>}
+      <article className={`article-body${isResearchDraft ? " sattar-article-body" : ""}`}>
+        {!isResearchDraft && <p className="article-dek">{story.standfirst}</p>}
+        {story.sections ? story.sections.map((section, sectionIndex) => <section className="sattar-story-chapter" key={section.heading}><p className="eyebrow">CHAPTER {String(sectionIndex + 1).padStart(2, "0")}</p><h2>{section.heading}</h2>{section.paragraphs.map((paragraph, index) => <p key={`${section.heading}-${index}`}>{isResearchDraft ? displayEditorialText(paragraph) : paragraph}</p>)}</section>) : story.body.map((paragraph, index) => <p key={`${story.slug}-paragraph-${index}`}>{isResearchDraft ? displayEditorialText(paragraph) : paragraph}</p>)}
+        <p className="article-byline">{story.author}{isResearchDraft && <><span>·</span></>}{story.dataStatus === "fictional_editorial_demo" && <><span>·</span> Concept preview; not a real interview or verified account.</>}</p>
       </article>
 
-      {contextSources.length > 0 && <aside className="context-references">
+      {!isResearchDraft && contextSources.length > 0 && <aside className="context-references">
         <p className="eyebrow">CONTEXT REFERENCES</p>
         <h2>Background reading</h2>
-        <p>These references provide context about the professional field. They do not verify the fictional person, career, projects, or achievements described in this concept article.</p>
+        <p>{isResearchDraft ? "Selected references support the reported details in this editorial draft. Interview statements are attributed, institutional work is distinguished from individual contributions, and the 2016 award is presented as a historical record." : "These references provide context about the professional field. They do not verify the fictional person, career, projects, or achievements described in this concept article."}</p>
         <ul>{contextSources.map((source) => <li key={source.id}>
           {source.url ? <a href={source.url} target="_blank" rel="noreferrer">{source.title}<span aria-hidden="true"> ↗</span></a> : <span>{source.title}</span>}
           <small>{source.publisher}</small>
@@ -64,7 +79,7 @@ async function Article({ params }: PageProps) {
       </aside>}
 
       {person && <section className="article-related-person">
-        <div><p className="eyebrow">{person.dataStatus === "fictional_editorial_demo" ? "FICTIONAL PROFILE" : "RELATED PROFILE"}</p><h2>Explore the {person.dataStatus === "fictional_editorial_demo" ? "illustrative " : ""}professional journey</h2>{person.dataStatus === "fictional_editorial_demo" && <p>This person and the biography are invented for the concept preview.</p>}</div>
+        <div><p className="eyebrow">{person.dataStatus === "fictional_editorial_demo" ? "FICTIONAL PROFILE" : isResearchDraft ? "RELATED EDITORIAL PROFILE" : "RELATED PROFILE"}</p><h2>Explore the {person.dataStatus === "fictional_editorial_demo" ? "illustrative " : ""}professional journey</h2>{person.dataStatus === "fictional_editorial_demo" && <p>This person and the biography are invented for the concept preview.</p>}{isResearchDraft && <p>This source-backed draft is shown only in the no-indexed preview while editorial and image-rights review is pending.</p>}</div>
         <PersonCard person={person} />
       </section>}
 
